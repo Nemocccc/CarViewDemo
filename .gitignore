@@ -1,0 +1,6 @@
+# Freebuff / local tooling state
+.freebuff/
+
+# OS
+.DS_Store
+Thumbs.db
